@@ -1,175 +1,7 @@
 {
-    "actualizado": "2026-12-05 23:00:47",
-    "cantidad": 33,
+    "actualizado": "2026-12-06 13:01:14",
+    "cantidad": 6,
     "archivos": [
-        {
-            "nombre": "202611192300_C3071_P4.zip",
-            "ruta": "fe/202611192300_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611192300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611200808_C3071_P4.zip",
-            "ruta": "fe/202611200808_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611200808_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611202301_C3071_P4.zip",
-            "ruta": "fe/202611202301_C3071_P4.zip",
-            "tamano": 1112,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611202301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611211137_C3071_P4.zip",
-            "ruta": "fe/202611211137_C3071_P4.zip",
-            "tamano": 1118,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611211137_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611212301_C3071_P4.zip",
-            "ruta": "fe/202611212301_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611212301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611221048_C3071_P4.zip",
-            "ruta": "fe/202611221048_C3071_P4.zip",
-            "tamano": 1119,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611221048_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611222301_C3071_P4.zip",
-            "ruta": "fe/202611222301_C3071_P4.zip",
-            "tamano": 1113,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611222301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611231106_C3071_P4.zip",
-            "ruta": "fe/202611231106_C3071_P4.zip",
-            "tamano": 1114,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611231106_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611232300_C3071_P4.zip",
-            "ruta": "fe/202611232300_C3071_P4.zip",
-            "tamano": 1086,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611232300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611241012_C3071_P4.zip",
-            "ruta": "fe/202611241012_C3071_P4.zip",
-            "tamano": 1089,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611241012_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611242300_C3071_P4.zip",
-            "ruta": "fe/202611242300_C3071_P4.zip",
-            "tamano": 1119,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611242300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611250941_C3071_P4.zip",
-            "ruta": "fe/202611250941_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611250941_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611252300_C3071_P4.zip",
-            "ruta": "fe/202611252300_C3071_P4.zip",
-            "tamano": 1115,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611252300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611260921_C3071_P4.zip",
-            "ruta": "fe/202611260921_C3071_P4.zip",
-            "tamano": 1087,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611260921_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611262300_C3071_P4.zip",
-            "ruta": "fe/202611262300_C3071_P4.zip",
-            "tamano": 1088,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611262300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611271003_C3071_P4.zip",
-            "ruta": "fe/202611271003_C3071_P4.zip",
-            "tamano": 1088,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611271003_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611272300_C3071_P4.zip",
-            "ruta": "fe/202611272300_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611272300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611281002_C3071_P4.zip",
-            "ruta": "fe/202611281002_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611281002_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611282301_C3071_P4.zip",
-            "ruta": "fe/202611282301_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611282301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611291224_C3071_P4.zip",
-            "ruta": "fe/202611291224_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611291224_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611292301_C3071_P4.zip",
-            "ruta": "fe/202611292301_C3071_P4.zip",
-            "tamano": 1087,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611292301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611300800_C3071_P4.zip",
-            "ruta": "fe/202611300800_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611300800_C3071_P4.zip"
-        },
-        {
-            "nombre": "202611302300_C3071_P4.zip",
-            "ruta": "fe/202611302300_C3071_P4.zip",
-            "tamano": 1119,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202611302300_C3071_P4.zip"
-        },
-        {
-            "nombre": "202612010947_C3071_P4.zip",
-            "ruta": "fe/202612010947_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612010947_C3071_P4.zip"
-        },
-        {
-            "nombre": "202612012301_C3071_P4.zip",
-            "ruta": "fe/202612012301_C3071_P4.zip",
-            "tamano": 1114,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612012301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202612020856_C3071_P4.zip",
-            "ruta": "fe/202612020856_C3071_P4.zip",
-            "tamano": 1115,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612020856_C3071_P4.zip"
-        },
-        {
-            "nombre": "202612022301_C3071_P4.zip",
-            "ruta": "fe/202612022301_C3071_P4.zip",
-            "tamano": 1117,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612022301_C3071_P4.zip"
-        },
-        {
-            "nombre": "202612030843_C3071_P4.zip",
-            "ruta": "fe/202612030843_C3071_P4.zip",
-            "tamano": 1116,
-            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612030843_C3071_P4.zip"
-        },
         {
             "nombre": "202612032300_C3071_P4.zip",
             "ruta": "fe/202612032300_C3071_P4.zip",
@@ -199,6 +31,12 @@
             "ruta": "fe/202612052300_C3071_P4.zip",
             "tamano": 1116,
             "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612052300_C3071_P4.zip"
+        },
+        {
+            "nombre": "202612061301_C3071_P4.zip",
+            "ruta": "fe/202612061301_C3071_P4.zip",
+            "tamano": 1117,
+            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612061301_C3071_P4.zip"
         }
     ]
 }
