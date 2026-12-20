@@ -1,6 +1,6 @@
 {
-    "actualizado": "2026-12-19 09:55:30",
-    "cantidad": 17,
+    "actualizado": "2026-12-19 23:00:51",
+    "cantidad": 18,
     "archivos": [
         {
             "nombre": "202612110800_C3071_P4.zip",
@@ -103,6 +103,12 @@
             "ruta": "fe/202612190955_C3071_P4.zip",
             "tamano": 1114,
             "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612190955_C3071_P4.zip"
+        },
+        {
+            "nombre": "202612192300_C3071_P4.zip",
+            "ruta": "fe/202612192300_C3071_P4.zip",
+            "tamano": 1116,
+            "url": "https://raw.githubusercontent.com/JUANCITOMASTERS/feCarfelsa/main/fe/202612192300_C3071_P4.zip"
         }
     ]
 }
